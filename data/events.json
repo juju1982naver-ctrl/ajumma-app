@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "events": [
   {
    "id": "양주-1",
@@ -59,6 +59,20 @@
   },
   {
    "id": "양주-5",
+   "category": "공연·전시",
+   "region": "양주",
+   "title": "예원예술대학교 『뮤지컬, 마음을 잇다』 공연 (옥정호수도서관)",
+   "startDate": "2026-11-20",
+   "endDate": "2026-12-10",
+   "time": "공연 12월 12일(토) 오후 3시 30분 ~ 5시",
+   "place": "옥정호수도서관 3층 예술극장",
+   "address": "경기도 양주시 옥정동로7길 110 (옥정호수도서관)",
+   "fee": "무료",
+   "description": "예원예술대학교 학생들이 레미제라블, 하데스타운, 렌트 같은 유명 뮤지컬 노래를 들려주는 갈라 콘서트예요. 양주시민이면 가족이 함께 신청할 수 있어요(동반 인원은 신청자 빼고 입력). 위 날짜는 신청 기간이고, 지금은 정원이 차서 대기 신청만 받아요. 양주시도서관 홈페이지에서 신청해요.",
+   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7640"
+  },
+  {
+   "id": "양주-6",
    "category": "체험·교육",
    "region": "양주",
    "title": "AI로 만드는 나만의 캐릭터 (숲길작은도서관)",
@@ -72,7 +86,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7646"
   },
   {
-   "id": "양주-6",
+   "id": "양주-7",
    "category": "체험·교육",
    "region": "양주",
    "title": "AI로 만드는 나만의 캐릭터 (행복한작은도서관)",
@@ -86,7 +100,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7645"
   },
   {
-   "id": "양주-7",
+   "id": "양주-8",
    "category": "체험·교육",
    "region": "양주",
    "title": "그림책 여행 (린파밀리에작은도서관)",
@@ -98,20 +112,6 @@
    "fee": "무료",
    "description": "계절 그림책을 읽으며 계절의 특징을 알아보고, 여러 재료로 그림책 주제를 표현해 보는 수업이에요. 대상은 초등 1~3학년 10명이고 재료비는 없어요. 위 날짜는 신청 기간이고 11월 25일(수) 오전 10시부터 선착순이라 일찍 신청하는 게 좋아요. 신청은 양주시 사립작은도서관 홈페이지 문화행사신청이나 전화로 해요. 문의 031-8082-7418.",
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7650"
-  },
-  {
-   "id": "양주-8",
-   "category": "체험·교육",
-   "region": "양주",
-   "title": "그림책 여행 (엘리프작은도서관)",
-   "startDate": "2026-11-25",
-   "endDate": "2026-12-04",
-   "time": "12월 7일(월)·8일(화) 오후 4시 ~ 6시 (2회)",
-   "place": "엘리프작은도서관 (엘리프 옥정 시그니처 상가동)",
-   "address": "경기도 양주시 옥정동로9길 35 (엘리프작은도서관)",
-   "fee": "무료",
-   "description": "계절 그림책을 읽으며 계절의 특징을 알아보고, 여러 재료로 그림책 주제를 표현해 보는 수업이에요. 대상은 초등 1~3학년 10명이고 재료비는 없어요. 위 날짜는 신청 기간이고 11월 25일(수) 오전 10시부터 선착순이라 일찍 신청하는 게 좋아요. 신청은 양주시 사립작은도서관 홈페이지 문화행사신청이나 전화로 해요. 문의 031-8082-7418.",
-   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7649"
   },
   {
    "id": "양주-9",
@@ -131,20 +131,6 @@
    "id": "양주-10",
    "category": "체험·교육",
    "region": "양주",
-   "title": "책이랑 놀자 (12월, 옥정호수도서관)",
-   "startDate": "2026-12-01",
-   "endDate": "2026-12-18",
-   "time": "12월 19일(토) 오전 11시 ~ 12시",
-   "place": "옥정호수도서관 3층 문화강좌실",
-   "address": "경기도 양주시 옥정동로7길 110 (옥정호수도서관)",
-   "fee": "무료",
-   "description": "유아교육 전공 대학생들이 재능기부로 그림책을 읽어 주고 율동·독후활동을 함께하는 수업이에요. 5~7세(2020~2022년생) 20명, 아이만 참여해요. 위 날짜는 신청 기간이고 12월 1일 오전 9시부터 선착순이에요. 부모가 대신 신청할 때는 아이 이름과 나이를 꼭 적어 주세요. 문의 031-8082-7471.",
-   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7651"
-  },
-  {
-   "id": "양주-11",
-   "category": "체험·교육",
-   "region": "양주",
    "title": "메리 크리스마스 달평씨, 신민재 작가와의 만남 (옥정호수도서관)",
    "startDate": "2026-12-02",
    "endDate": "2026-12-18",
@@ -156,21 +142,21 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7660"
   },
   {
-   "id": "양주-12",
+   "id": "양주-11",
    "category": "공연·전시",
    "region": "양주",
-   "title": "2026 장흥면 주민자치회 송년음악회",
-   "startDate": "2026-12-05",
-   "endDate": "2026-12-05",
-   "time": "오후 4시",
-   "place": "장흥문화체육센터 3층 대강당",
-   "address": "경기도 양주시 장흥면 호국로 176-14 (장흥문화체육센터)",
-   "fee": "",
-   "description": "마론윈드오케스트라를 초청해 여는 송년 음악회예요. 장흥면 주민이 아니어도 누구나 갈 수 있고 200명까지 QR코드로 선착순 접수해요. 접수 QR은 양주시청 안내 글의 포스터에 있어요. 문의 장흥면 주민자치회 031-855-0223.",
-   "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=203&bbsNo=14&nttNo=209604"
+   "title": "홍수현 개인전 《프레임: 안과 밖의 가장자리에서》",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-22",
+   "time": "오전 10시 ~ 오후 5시 (일·월요일, 공휴일 휴관)",
+   "place": "양주시립미술창작스튜디오 3층 777갤러리",
+   "address": "",
+   "fee": "무료",
+   "description": "양주시립미술창작스튜디오 입주작가 홍수현의 개인전이에요. 옛 모텔을 고친 갤러리에서 '창문'과 '틀'을 주제로 공간과 빛을 느껴 보는 전시예요. 12월 19일(토)에는 작가와 함께 전시를 보고 질문하는 '작가와의 대화'도 무료로 있어요. 일·월요일은 쉬니 주의하세요. 문의 031-8082-4246.",
+   "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=203&bbsNo=14&nttNo=210431"
   },
   {
-   "id": "양주-13",
+   "id": "양주-12",
    "category": "공연·전시",
    "region": "양주",
    "title": "2026 양주시립예술단 송년음악회",
@@ -184,7 +170,49 @@
    "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=203&bbsNo=14&nttNo=209822"
   },
   {
-   "id": "의정부-14",
+   "id": "양주-13",
+   "category": "체험·교육",
+   "region": "양주",
+   "title": "[새해특강] 수묵일러스트 달력만들기 (남면도서관)",
+   "startDate": "2026-12-15",
+   "endDate": "2026-12-31",
+   "time": "수업 2027년 1월 9일(토) 오후 2시",
+   "place": "남면도서관 2층 문화강좌실",
+   "address": "",
+   "fee": "무료",
+   "description": "수묵 그림으로 새해 달력을 만들어 보는 하루 수업이에요. 초등 1~3학년(2026년 기준) 12명을 뽑아요. 위 날짜는 신청 기간이고, 12월 15일 오전 10시부터 양주시도서관 홈페이지에서 신청해요.",
+   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7664"
+  },
+  {
+   "id": "양주-14",
+   "category": "체험·교육",
+   "region": "양주",
+   "title": "[겨울독서교실] 그림책으로 만나는 겨울 이야기 (광적도서관)",
+   "startDate": "2026-12-22",
+   "endDate": "2027-01-08",
+   "time": "수업 2027년 1월 12일~15일 오후 4시~5시 30분 (4회)",
+   "place": "광적도서관 1층 다목적실",
+   "address": "",
+   "fee": "재료비 10,000원",
+   "description": "겨울을 주제로 한 그림책을 함께 읽고 여러 가지 활동을 해 보는 4일짜리 겨울독서교실이에요. 초등 전 학년(2026년 기준) 12명을 뽑아요. 위 날짜는 신청 기간이고, 12월 22일 오전 10시부터 신청해요. 부모 아이디로 신청할 땐 아이 이름·학교·학년을 적어야 하고, 신청이 절반이 안 되면 폐강될 수 있어요. 문의 031-8082-7482.",
+   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7681"
+  },
+  {
+   "id": "양주-15",
+   "category": "체험·교육",
+   "region": "양주",
+   "title": "[겨울독서교실] 창의수학 GO 보드게임 GO (광적도서관)",
+   "startDate": "2026-12-22",
+   "endDate": "2026-12-31",
+   "time": "수업 2027년 1월 5일~8일 오후 2시~3시 30분 (4회)",
+   "place": "광적도서관 1층 다목적실",
+   "address": "",
+   "fee": "무료",
+   "description": "수학 교구로 생각하는 힘을 키우고 친구들과 보드게임을 즐기는 4일짜리 겨울독서교실이에요. 초등 전 학년(2026년 기준) 12명을 뽑아요. 위 날짜는 신청 기간이고, 12월 22일 오전 10시부터 신청해요. 부모 아이디로 신청할 땐 아이 이름·학교·학년을 적어야 해요. 문의 031-8082-7482.",
+   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7680"
+  },
+  {
+   "id": "의정부-16",
    "category": "공연·전시",
    "region": "의정부",
    "title": "지역작가 공감갤러리 〈한 작가 한 달〉",
@@ -198,7 +226,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_04D.php?EXB_CODE=202605061540479"
   },
   {
-   "id": "의정부-15",
+   "id": "의정부-17",
    "category": "공연·전시",
    "region": "의정부",
    "title": "2026 이음 초청전시 - 이나영",
@@ -212,7 +240,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_04D.php?EXB_CODE=202611260939599"
   },
   {
-   "id": "의정부-16",
+   "id": "의정부-18",
    "category": "공연·전시",
    "region": "의정부",
    "title": "제30회 한국서예협회 의정부시지부전",
@@ -226,49 +254,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_04D.php?EXB_CODE=202611280926175"
   },
   {
-   "id": "의정부-17",
-   "category": "공연·전시",
-   "region": "의정부",
-   "title": "제47회 의정부시립무용단 정기공연 〈순백의 궤적 오방의 꽃이 되다〉",
-   "startDate": "2026-12-04",
-   "endDate": "2026-12-04",
-   "time": "오후 7시 30분 (70분, 쉬는 시간 없음)",
-   "place": "의정부예술의전당 대극장",
-   "address": "경기도 의정부시 의정로 1 (의정부예술의전당)",
-   "fee": "무료",
-   "description": "의정부시립무용단의 정기공연으로, 우리 춤 무대를 볼 수 있어요. 만 6세 이상 관람할 수 있고 전석 무료예요. 예매는 의정부문화관광재단 홈페이지에서 해요. 문의 031-877-8891.",
-   "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202611101716483"
-  },
-  {
-   "id": "의정부-18",
-   "category": "공연·전시",
-   "region": "의정부",
-   "title": "의정부기독합창단 제34회 정기연주회",
-   "startDate": "2026-12-05",
-   "endDate": "2026-12-05",
-   "time": "오후 5시 (120분)",
-   "place": "의정부예술의전당 대극장",
-   "address": "경기도 의정부시 의정로 1 (의정부예술의전당)",
-   "fee": "전석 2만 원",
-   "description": "의정부기독합창단이 여는 연말 정기 연주회예요. 성가와 합창곡을 들을 수 있어요. 문의 010-2799-1874.",
-   "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202610140937261"
-  },
-  {
    "id": "의정부-19",
-   "category": "공연·전시",
-   "region": "의정부",
-   "title": "지브리 영화음악 콘서트 2026 - 의정부 앙코르",
-   "startDate": "2026-12-05",
-   "endDate": "2026-12-05",
-   "time": "오후 3시, 오후 6시 (90분, 쉬는 시간 10분)",
-   "place": "의정부문화관광재단 소극장",
-   "address": "경기도 의정부시 의정로 1 (의정부예술의전당)",
-   "fee": "전석 4만 원",
-   "description": "〈이웃집 토토로〉, 〈센과 치히로의 행방불명〉, 〈하울의 움직이는 성〉 같은 지브리 애니메이션 음악을 연주하는 콘서트예요. 반응이 좋아서 다시 열리는 앙코르 공연이에요. 5세 이상(2022년 이전 출생) 볼 수 있어서 어린 아이와 함께 가기 좋아요. 예매는 티켓링크에서 해요. 문의 0507-1338-4810.",
-   "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202607011745212"
-  },
-  {
-   "id": "의정부-20",
    "category": "공연·전시",
    "region": "의정부",
    "title": "의정부시립합창단 제37회 정기연주회 〈겨울의 노래 희망의 하모니〉",
@@ -282,7 +268,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202611121423368"
   },
   {
-   "id": "의정부-21",
+   "id": "의정부-20",
    "category": "공연·전시",
    "region": "의정부",
    "title": "2026 의정부시어린이오케스트라 정기연주회 〈ARMONIA〉",
@@ -294,6 +280,20 @@
    "fee": "무료",
    "description": "의정부시어린이오케스트라 친구들이 꾸미는 연말 정기연주회예요. 또래 아이들이 연주하는 무대라 아이들이 보면 자극도 되고 좋아해요. 5세 이상 볼 수 있고 전석 무료예요. 공연 시간은 1시간이에요. 문의 010-2039-7906.",
    "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202611241020220"
+  },
+  {
+   "id": "의정부-21",
+   "category": "공연·전시",
+   "region": "의정부",
+   "title": "가족극 〈고래바위에서 기다려〉",
+   "startDate": "2026-12-17",
+   "endDate": "2026-12-17",
+   "time": "오전 10시 30분 (50분)",
+   "place": "의정부예술의전당 소극장",
+   "address": "경기도 의정부시 의정로 1 (의정부예술의전당)",
+   "fee": "전석 20,000원",
+   "description": "의정부예술의전당 소극장에서 하는 50분짜리 가족극이에요. 3세 이상이면 볼 수 있어서 어린 동생이랑 같이 가기도 괜찮아요. 평일(목) 오전 공연이라 방학 전이면 시간 맞추기가 좀 어려울 수 있어요. 10명 이상 단체는 50% 할인이 있어요. 문의 031-828-5841.",
+   "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202612051050155"
   },
   {
    "id": "의정부-22",
@@ -310,7 +310,21 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202609011659077"
   },
   {
-   "id": "동두천-23",
+   "id": "의정부-23",
+   "category": "공연·전시",
+   "region": "의정부",
+   "title": "HOLD {} 전",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "time": "오전 10시 ~ 오후 5시",
+   "place": "의정부예술의전당 원형전시장",
+   "address": "경기도 의정부시 의정로 1 (의정부예술의전당)",
+   "fee": "무료",
+   "description": "의정부예술의전당 원형전시장에서 주말 이틀 동안 열리는 무료 전시예요. 나이 제한 없이 누구나 볼 수 있어요. 20일(일)은 전시 철수 때문에 관람 시간이 바뀔 수 있으니 가기 전에 전화로 확인하세요. 문의 010-5156-3680.",
+   "url": "https://www.uac.or.kr/newuac/performance/performance_04D.php?EXB_CODE=202612021451405"
+  },
+  {
+   "id": "동두천-24",
    "category": "공연·전시",
    "region": "동두천",
    "title": "동두천시 학교 밖 청소년 지원센터 성장 전시회",
@@ -322,20 +336,6 @@
    "fee": "무료",
    "description": "학교 밖 청소년들이 지역과 함께 한 해 동안 만든 작품으로 성장 기록을 보여주는 전시예요. 시민 누구나 자유롭게 들러 볼 수 있어요. 12월 10일까지 네이버폼(naver.me/Fz8F5zm7)으로 사전 신청하고 관람하면 작은 상품을 준대요. 문의 031-865-2000.",
    "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=162950"
-  },
-  {
-   "id": "동두천-24",
-   "category": "공연·전시",
-   "region": "동두천",
-   "title": "경기필하모닉 클래식 콘서트",
-   "startDate": "2026-12-02",
-   "endDate": "2026-12-02",
-   "time": "12월 2일(수) 오후 7시 30분",
-   "place": "동두천시민회관",
-   "address": "",
-   "fee": "전석 무료",
-   "description": "경기필하모닉오케스트라가 동두천시민회관에서 여는 클래식 공연이에요. 전석 무료이고 7세 이상 볼 수 있어요. 온라인 예매 300석, 현장 예매 180석이라 미리 예매해 두는 게 좋아요. 예매 문의 070-4226-5440.",
-   "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=162976"
   },
   {
    "id": "동두천-25",
@@ -353,34 +353,6 @@
   },
   {
    "id": "동두천-26",
-   "category": "축제·장터",
-   "region": "동두천",
-   "title": "캠프 케이시 성탄 트리 점등식 (미군부대 개방 행사)",
-   "startDate": "2026-12-04",
-   "endDate": "2026-12-04",
-   "time": "오후 4시 30분 ~ 9시 30분",
-   "place": "캠프 케이시 임펙트 존",
-   "address": "",
-   "fee": "",
-   "description": "동두천 캠프 케이시가 시민에게 문을 열고 성탄 트리 점등식을 해요. 크리스마스 음악 공연과 산타클로스 기념촬영 같은 연말 행사가 있어요. 주민등록번호가 있는 신분증(모바일 신분증 가능)을 꼭 챙기고, 차는 못 들어가서 걸어서 입장해요. 만 17세 미만은 어른과 함께 가야 하고, 보안 검색·가방 검사가 있으며 반려동물은 못 데려가요. 문의 031-860-2731.",
-   "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=163075"
-  },
-  {
-   "id": "동두천-27",
-   "category": "공연·전시",
-   "region": "동두천",
-   "title": "2026 동두천시립이담농악단 정기공연",
-   "startDate": "2026-12-05",
-   "endDate": "2026-12-05",
-   "time": "12월 5일(토) 오후 4시",
-   "place": "동두천시 시민회관 공연장",
-   "address": "",
-   "fee": "",
-   "description": "동두천시립이담농악단의 올해 정기공연이에요. 전통 농악에 안데스 음악과 남미 리듬을 섞은 창작 공연이라 아이들도 신나게 볼 수 있을 것 같아요. 관람료와 예매 방법은 시청 안내글에 없어서 문의해 보세요. 문의 031-860-2105(문화예술과).",
-   "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=162936"
-  },
-  {
-   "id": "동두천-28",
    "category": "공연·전시",
    "region": "동두천",
    "title": "꿈나무정보도서관 12월 주말영화 (겨울왕국 2·업 등)",
@@ -394,7 +366,7 @@
    "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=163041"
   },
   {
-   "id": "동두천-29",
+   "id": "동두천-27",
    "category": "공연·전시",
    "region": "동두천",
    "title": "제28회 송년음악회 (초대가수 자두)",
@@ -408,7 +380,7 @@
    "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=162937"
   },
   {
-   "id": "동두천-30",
+   "id": "동두천-28",
    "category": "공연·전시",
    "region": "동두천",
    "title": "오르빛도서관 크리스마스 재즈콘서트",
@@ -422,7 +394,7 @@
    "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=162819"
   },
   {
-   "id": "연천-31",
+   "id": "연천-29",
    "category": "축제·장터",
    "region": "연천",
    "title": "2026 연말연시 빛의 광장",
@@ -436,7 +408,7 @@
    "url": "https://www.facebook.com/talkyc/posts/1437980045146827"
   },
   {
-   "id": "연천-32",
+   "id": "연천-30",
    "category": "공연·전시",
    "region": "연천",
    "title": "연천도서관 힐링 콘서트: 라온 칸타레",
@@ -450,7 +422,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1305"
   },
   {
-   "id": "연천-33",
+   "id": "연천-31",
    "category": "체험·교육",
    "region": "연천",
    "title": "2027년 추천도서 가가호호 책배달 서비스 (어린이)",
@@ -464,7 +436,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1302"
   },
   {
-   "id": "연천-34",
+   "id": "연천-32",
    "category": "체험·교육",
    "region": "연천",
    "title": "DMZ 농업문화유산 '각담'과 야생동물 알아보기 (임진강자연센터)",
@@ -478,7 +450,7 @@
    "url": "https://www.yeoncheon.go.kr/www/selectBbsNttView.do?key=3386&bbsNo=8&nttNo=110543"
   },
   {
-   "id": "연천-35",
+   "id": "연천-33",
    "category": "공연·전시",
    "region": "연천",
    "title": "주현미, 가요백년을 노래하다",
@@ -492,7 +464,7 @@
    "url": "https://yccs.or.kr/pub/perform/18640.do"
   },
   {
-   "id": "연천-36",
+   "id": "연천-34",
    "category": "공연·전시",
    "region": "연천",
    "title": "YES오케스트라 2026 제12회 정기연주회",
@@ -506,7 +478,7 @@
    "url": "https://yccs.or.kr/pub/perform/18699.do"
   },
   {
-   "id": "포천-37",
+   "id": "포천-35",
    "category": "공연·전시",
    "region": "포천",
    "title": "포천시립민속예술단 송년공연 「삼색풍류: 일상에 스미다」",
@@ -520,7 +492,7 @@
    "url": "https://pcfac.or.kr/sub02/sub01-1.php?type=view&uid=1819329"
   },
   {
-   "id": "포천-38",
+   "id": "포천-36",
    "category": "공연·전시",
    "region": "포천",
    "title": "2026 농협은행과 함께하는 〈포천사랑 가곡의 밤〉",
@@ -534,7 +506,7 @@
    "url": "https://pcfac.or.kr/sub02/sub01-1.php?type=view&uid=1819340"
   },
   {
-   "id": "포천-39",
+   "id": "포천-37",
    "category": "공연·전시",
    "region": "포천",
    "title": "포천시립소년소녀합창단 기획연주 〈겨울, 노래로 하나되다〉",
@@ -548,7 +520,7 @@
    "url": "https://pcfac.or.kr/sub02/sub01-1.php?type=view&uid=1819345"
   },
   {
-   "id": "포천-40",
+   "id": "포천-38",
    "category": "공연·전시",
    "region": "포천",
    "title": "송년음악회 〈크리스마스 뮤지컬 갈라〉",
@@ -562,7 +534,7 @@
    "url": "https://www.pcfac.or.kr/sub02/sub01-1.php"
   },
   {
-   "id": "포천-41",
+   "id": "포천-39",
    "category": "축제·장터",
    "region": "포천",
    "title": "포천백운계곡 동장군축제",
