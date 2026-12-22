@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "events": [
   {
    "id": "양주-1",
@@ -17,17 +17,17 @@
   },
   {
    "id": "양주-2",
-   "category": "공연·전시",
+   "category": "체험·교육",
    "region": "양주",
-   "title": "홍수현 개인전 《프레임: 안과 밖의 가장자리에서》",
-   "startDate": "2026-12-04",
-   "endDate": "2026-12-22",
-   "time": "오전 10시 ~ 오후 5시 (일·월요일, 공휴일 휴관)",
-   "place": "양주시립미술창작스튜디오 3층 777갤러리",
+   "title": "양주시 스스로플러스 학습튜터링 (온라인 1:1)",
+   "startDate": "2026-12-14",
+   "endDate": "2027-02-28",
+   "time": "겨울방학 동안 회당 60분, 총 12회",
+   "place": "온라인(비대면)",
    "address": "",
-   "fee": "무료",
-   "description": "양주시립미술창작스튜디오 입주작가 홍수현의 개인전이에요. 옛 모텔을 고친 갤러리에서 '창문'과 '틀'을 주제로 공간과 빛을 느껴 보는 전시예요. 12월 19일(토)에는 작가와 함께 전시를 보고 질문하는 '작가와의 대화'도 무료로 있어요. 일·월요일은 쉬니 주의하세요. 문의 031-8082-4246.",
-   "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=203&bbsNo=14&nttNo=210431"
+   "fee": "",
+   "description": "대학생 튜터와 EBS 교재로 국어·영어·수학 중 한 과목을 1:1 온라인으로 공부하는 프로그램이에요. 대상은 양주에 사는 초등 4학년~고2(2026학년도 기준), 모두 160명이에요. 12월 14일 오전 10시부터 양주진로진학플랫폼(꿈자람센터 프로그램)에서 선착순으로 받으니 이미 찼을 수도 있어요. 시작 전후로 학습 진단 검사도 해 줘요.",
+   "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=203&bbsNo=14&nttNo=210522"
   },
   {
    "id": "양주-3",
@@ -131,6 +131,20 @@
    "id": "양주-10",
    "category": "체험·교육",
    "region": "양주",
+   "title": "[겨울독서교실] 그림책아뜰리에 K아트 (덕정도서관)",
+   "startDate": "2026-12-22",
+   "endDate": "2027-01-08",
+   "time": "수업 2027년 1월 12일(화)~15일(금) 오후 2시~3시 30분",
+   "place": "덕정도서관 4층 문화강좌실",
+   "address": "",
+   "fee": "재료비 24,000원",
+   "description": "그림책을 읽고 미술 작품으로 표현해 보는 겨울방학 독서교실이에요. 대상은 초등 1~3학년 12명이에요. 위 날짜는 신청 기간이고 양주시도서관 홈페이지에서 신청해요. 강의계획서를 꼭 읽어 보고 신청해 달라고 해요.",
+   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7740"
+  },
+  {
+   "id": "양주-11",
+   "category": "체험·교육",
+   "region": "양주",
    "title": "[겨울독서교실] 그림책으로 만나는 겨울 이야기 (광적도서관)",
    "startDate": "2026-12-22",
    "endDate": "2027-01-08",
@@ -142,7 +156,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7681"
   },
   {
-   "id": "양주-11",
+   "id": "양주-12",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 똑똑하고 야무진 경제습관 (남면도서관)",
@@ -156,7 +170,21 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7682"
   },
   {
-   "id": "양주-12",
+   "id": "양주-13",
+   "category": "체험·교육",
+   "region": "양주",
+   "title": "[겨울독서교실] 역사를 바꾼 외교의 순간 (덕정도서관)",
+   "startDate": "2026-12-22",
+   "endDate": "2027-01-15",
+   "time": "수업 2027년 1월 19일(화)~22일(금) 오후 1시 30분~3시 30분",
+   "place": "덕정도서관 4층 문화강좌실",
+   "address": "",
+   "fee": "재료비 10,000원",
+   "description": "역사 속 외교 장면을 책으로 함께 읽고 이야기 나누는 겨울방학 독서교실이에요. 대상은 초등(예비) 4~6학년 15명이에요. 위 날짜는 신청 기간이고 양주시도서관 홈페이지에서 신청해요. 강의계획서를 꼭 읽어 보고 신청해 달라고 해요.",
+   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7741"
+  },
+  {
+   "id": "양주-14",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 창의수학 GO 보드게임 GO (광적도서관)",
@@ -170,7 +198,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7680"
   },
   {
-   "id": "양주-13",
+   "id": "양주-15",
    "category": "체험·교육",
    "region": "양주",
    "title": "겨울방학 특강 〈독립운동가의 비밀작전!〉 (고암작은도서관)",
@@ -184,7 +212,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7704"
   },
   {
-   "id": "양주-14",
+   "id": "양주-16",
    "category": "체험·교육",
    "region": "양주",
    "title": "겨울방학 특강 〈뚜루봇과 떠나는 코딩 모험〉 (고암작은도서관)",
@@ -198,7 +226,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7705"
   },
   {
-   "id": "양주-15",
+   "id": "양주-17",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 그림책 상상 여행_겨울속으로 (옥정호수도서관)",
@@ -212,7 +240,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7722"
   },
   {
-   "id": "양주-16",
+   "id": "양주-18",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 작가처럼 쓰고 토론하는 〈노벨문학상 탐험대〉 (옥정호수도서관)",
@@ -226,7 +254,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7721"
   },
   {
-   "id": "양주-17",
+   "id": "양주-19",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 지구 사랑 보드게임 (옥정호수도서관)",
@@ -240,7 +268,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7723"
   },
   {
-   "id": "양주-18",
+   "id": "양주-20",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 눈 오는 날, 속닥속닥 (꿈나무도서관)",
@@ -254,7 +282,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7720"
   },
   {
-   "id": "양주-19",
+   "id": "양주-21",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 빛과 그림자로 떠나는 겨울 이야기 여행 (장흥작은도서관)",
@@ -268,7 +296,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7685"
   },
   {
-   "id": "양주-20",
+   "id": "양주-22",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 빛을 그리는 시간: 겨울빛 썬캐처 (장흥작은도서관)",
@@ -282,7 +310,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7684"
   },
   {
-   "id": "의정부-21",
+   "id": "의정부-23",
    "category": "공연·전시",
    "region": "의정부",
    "title": "지역작가 공감갤러리 〈한 작가 한 달〉",
@@ -296,7 +324,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_04D.php?EXB_CODE=202605061540479"
   },
   {
-   "id": "동두천-22",
+   "id": "동두천-24",
    "category": "공연·전시",
    "region": "동두천",
    "title": "꿈나무정보도서관 12월 주말영화 (겨울왕국 2·업 등)",
@@ -310,7 +338,21 @@
    "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=163041"
   },
   {
-   "id": "동두천-23",
+   "id": "동두천-25",
+   "category": "체험·교육",
+   "region": "동두천",
+   "title": "꿈나무정보도서관 겨울방학 특강 (전래놀이·하브루타 보드게임)",
+   "startDate": "2026-12-14",
+   "endDate": "2026-12-24",
+   "time": "수업 2027년 1월 5일(화)~14일(목)",
+   "place": "꿈나무정보도서관 지하 1층 새싹터",
+   "address": "",
+   "fee": "",
+   "description": "책 읽고 토론한 다음 전래놀이와 보드게임을 하는 겨울방학 특강이에요. 초등 1~2학년은 '옛 이야기 속 전래놀이 보물찾기', 3~4학년은 '그림책 하브루타와 보드게임'을 해요. 위 날짜는 신청 기간이고 동두천시 도서관 홈페이지(lib.ddc.go.kr)에서 선착순으로 받아요. 문의 031-860-3285.",
+   "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=163666"
+  },
+  {
+   "id": "동두천-26",
    "category": "체험·교육",
    "region": "동두천",
    "title": "경기북부어린이박물관 다시 문 열어요",
@@ -324,7 +366,7 @@
    "url": "https://ngcm.ggcf.kr/boards/news/articles/633"
   },
   {
-   "id": "동두천-24",
+   "id": "동두천-27",
    "category": "체험·교육",
    "region": "동두천",
    "title": "재개관 기념 크리스마스 특별행사 〈크리스마스가 자라는 숲〉",
@@ -338,21 +380,7 @@
    "url": "https://ngcm.ggcf.kr/events/142"
   },
   {
-   "id": "동두천-25",
-   "category": "체험·교육",
-   "region": "동두천",
-   "title": "동두천 교육발전특구 꿈이룸콘서트 (체험 부스)",
-   "startDate": "2026-12-22",
-   "endDate": "2026-12-22",
-   "time": "체험 부스 오후 2시 ~ 6시 · 콘서트 오후 4시 ~ 6시",
-   "place": "동두천시 평생학습과 2층 한울림공연장·1~2층 로비",
-   "address": "",
-   "fee": "",
-   "description": "동두천시 교육발전특구 1년 성과를 나누는 행사인데, 로비에서 AI 자율주행 로봇 시연, 슈링클스 만들기, 키링·인형뽑기, AI 포토부스 같은 체험 부스가 오후 2시부터 열려요. 오후 4시부터는 KCM WIND 오케스트라 축하 공연과 카이스트 AI 연구원 허성범 씨의 특별강연(AI 시대의 미래 생존법)이 있어요. 평일(화요일) 오후라 하교 뒤 아이와 들르기 좋아요. 문의 미래교육진흥원 031-860-3318.",
-   "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=163398"
-  },
-  {
-   "id": "동두천-26",
+   "id": "동두천-28",
    "category": "공연·전시",
    "region": "동두천",
    "title": "오르빛도서관 크리스마스 재즈콘서트",
@@ -366,7 +394,7 @@
    "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=162819"
   },
   {
-   "id": "연천-27",
+   "id": "연천-29",
    "category": "축제·장터",
    "region": "연천",
    "title": "2026 연말연시 빛의 광장",
@@ -380,7 +408,7 @@
    "url": "https://www.facebook.com/talkyc/posts/1437980045146827"
   },
   {
-   "id": "연천-28",
+   "id": "연천-30",
    "category": "체험·교육",
    "region": "연천",
    "title": "2027년 추천도서 가가호호 책배달 서비스 (어린이)",
@@ -394,7 +422,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1302"
   },
   {
-   "id": "연천-29",
+   "id": "연천-31",
    "category": "공연·전시",
    "region": "연천",
    "title": "교류전 《오스트로네시아의 의복》 (전곡선사박물관)",
@@ -408,7 +436,7 @@
    "url": "https://jgpm.ggcf.kr/exhibitions/115"
   },
   {
-   "id": "연천-30",
+   "id": "연천-32",
    "category": "체험·교육",
    "region": "연천",
    "title": "[겨울독서교실] GO 보드게임 GO (연천도서관)",
@@ -422,7 +450,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1313"
   },
   {
-   "id": "연천-31",
+   "id": "연천-33",
    "category": "체험·교육",
    "region": "연천",
    "title": "[겨울독서교실] 그림책으로 보는 감정 이야기 (연천 중앙도서관)",
@@ -436,7 +464,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1307"
   },
   {
-   "id": "연천-32",
+   "id": "연천-34",
    "category": "체험·교육",
    "region": "연천",
    "title": "[겨울독서교실] 동화로 보는 역사 이야기 (연천 중앙도서관)",
@@ -450,7 +478,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1308"
   },
   {
-   "id": "연천-33",
+   "id": "연천-35",
    "category": "체험·교육",
    "region": "연천",
    "title": "[겨울독서교실] 생각이 쑥쑥! 지혜가 솔솔! 창의 한자 놀이 (연천도서관)",
@@ -464,7 +492,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1312"
   },
   {
-   "id": "연천-34",
+   "id": "연천-36",
    "category": "체험·교육",
    "region": "연천",
    "title": "[겨울독서교실] 이야기와 보드게임 (연천 중앙도서관)",
@@ -478,7 +506,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1309"
   },
   {
-   "id": "연천-35",
+   "id": "연천-37",
    "category": "공연·전시",
    "region": "연천",
    "title": "경기 대학생 뮤지컬 페스티벌 〈산초 가디언 오브 드림즈〉",
@@ -492,7 +520,7 @@
    "url": "https://yccs.or.kr/pub/perform/18728.do"
   },
   {
-   "id": "포천-36",
+   "id": "포천-38",
    "category": "공연·전시",
    "region": "포천",
    "title": "송년음악회 〈크리스마스 뮤지컬 갈라〉",
@@ -506,7 +534,7 @@
    "url": "https://pcfac.or.kr/sub02/sub01-1.php?type=view&uid=1819323"
   },
   {
-   "id": "포천-37",
+   "id": "포천-39",
    "category": "축제·장터",
    "region": "포천",
    "title": "포천백운계곡 동장군축제",
@@ -520,7 +548,7 @@
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=12109&pRo=2"
   },
   {
-   "id": "포천-38",
+   "id": "포천-40",
    "category": "축제·장터",
    "region": "포천",
    "title": "산타 in 한탄강 with 한탄강 크리스마스 용암마켓",
