@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "events": [
   {
    "id": "양주-1",
@@ -33,32 +33,18 @@
    "id": "양주-3",
    "category": "체험·교육",
    "region": "양주",
-   "title": "[겨울독서교실] 3D펜 창의 메이커 교실 (양주희망도서관)",
-   "startDate": "2026-12-16",
-   "endDate": "2026-12-31",
-   "time": "수업 2027년 1월 12일(화)~15일(금) 오전 10시~11시 30분 (4회)",
-   "place": "양주희망도서관 2층 배움실",
-   "address": "경기도 양주시 삼숭로38번길 78-47 (양주희망도서관)",
-   "fee": "재료비 15,000원",
-   "description": "초등 3~5학년(2027년 기준)이 3D펜으로 직접 작품을 만들어 보는 4일짜리 겨울방학 수업이에요. 지금은 정원이 다 차서 대기자 접수만 받고 있어요. 재료비는 접수자에게 문자로 안내하고, 재료 주문 뒤에는 환불이 어려워요. 위 날짜는 신청 기간이고, 문의는 031-8082-7463이에요.",
-   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7701"
-  },
-  {
-   "id": "양주-4",
-   "category": "체험·교육",
-   "region": "양주",
    "title": "[겨울독서교실] 그림책을 펼치면 〈완벽한 겨울〉 (고읍도서관)",
    "startDate": "2026-12-16",
    "endDate": "2027-01-03",
    "time": "수업 2027년 1월 11일(월)~14일(목) 오후 1시 30분~3시 (4회)",
    "place": "고읍도서관 1층 문화강좌실",
-   "address": "",
+   "address": "경기도 양주시 고읍남로 207 (고읍도서관)",
    "fee": "무료",
    "description": "여러 나라 그림책을 같이 읽고 느낀 점을 만들기·그리기 같은 독후 활동으로 표현해 보는 겨울방학 독서교실이에요. 대상은 7세~초등 2학년(2026년 기준), 12명이에요. 위 날짜는 신청 기간이고 12월 16일 오전 10시부터 받아요. 신청이 절반 미만이면 폐강될 수 있어요. 문의 031-8082-7443.",
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7706"
   },
   {
-   "id": "양주-5",
+   "id": "양주-4",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 도서관에서 만나는 사계절 (양주희망도서관)",
@@ -72,21 +58,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7700"
   },
   {
-   "id": "양주-6",
-   "category": "체험·교육",
-   "region": "양주",
-   "title": "[겨울독서교실] 책 밖으로 나온 사고력 놀이터: 전략 보드게임 (고읍도서관)",
-   "startDate": "2026-12-16",
-   "endDate": "2027-01-03",
-   "time": "수업 2027년 1월 11일(월)~14일(목) 오후 1시 30분~3시 30분 (4회)",
-   "place": "고읍도서관 2층 문화강좌실",
-   "address": "",
-   "fee": "재료비 5,000원",
-   "description": "전략 보드게임을 하면서 논리력과 문제 해결력을 키우는 겨울방학 독서교실이에요. 대상은 초등 3~6학년(2026년 기준), 15명이에요. 재료비 5,000원은 활동지와 보드게임 대여료예요. 위 날짜는 신청 기간이고 신청이 절반 미만이면 폐강될 수 있어요. 문의 031-8082-7443.",
-   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7707"
-  },
-  {
-   "id": "양주-7",
+   "id": "양주-5",
    "category": "체험·교육",
    "region": "양주",
    "title": "겨울방학 특강 〈꿈을 담는 캘리그라피 달력〉 (덕계도서관)",
@@ -100,7 +72,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7703"
   },
   {
-   "id": "양주-8",
+   "id": "양주-6",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 경제야, 우리 놀자! (남면도서관)",
@@ -114,7 +86,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7683"
   },
   {
-   "id": "양주-9",
+   "id": "양주-7",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 그림책아뜰리에 K아트 (덕정도서관)",
@@ -128,7 +100,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7740"
   },
   {
-   "id": "양주-10",
+   "id": "양주-8",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 그림책으로 만나는 겨울 이야기 (광적도서관)",
@@ -142,7 +114,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7681"
   },
   {
-   "id": "양주-11",
+   "id": "양주-9",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 똑똑하고 야무진 경제습관 (남면도서관)",
@@ -156,7 +128,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7682"
   },
   {
-   "id": "양주-12",
+   "id": "양주-10",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 역사를 바꾼 외교의 순간 (덕정도서관)",
@@ -170,7 +142,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7741"
   },
   {
-   "id": "양주-13",
+   "id": "양주-11",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 창의수학 GO 보드게임 GO (광적도서관)",
@@ -184,24 +156,10 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7680"
   },
   {
-   "id": "양주-14",
+   "id": "양주-12",
    "category": "체험·교육",
    "region": "양주",
-   "title": "겨울방학 특강 〈독립운동가의 비밀작전!〉 (고암작은도서관)",
-   "startDate": "2026-12-22",
-   "endDate": "2027-01-10",
-   "time": "수업 2027년 1월 12일(화)~14일(목) 오전 10시~12시 (3회)",
-   "place": "회천청소년문화의집 3층 모여방1 (고암작은도서관)",
-   "address": "",
-   "fee": "재료비 10,000원",
-   "description": "독립운동가 이야기를 활동으로 풀어 보는 겨울방학 특강이에요. 대상은 초등 4~6학년 15명이에요. 보호자가 대신 접수하면 아이 이름과 나이를 꼭 적어 주세요. 문의 031-8082-7452. 위 날짜는 신청 기간이에요.",
-   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7704"
-  },
-  {
-   "id": "양주-15",
-   "category": "체험·교육",
-   "region": "양주",
-   "title": "겨울방학 특강 〈뚜루봇과 떠나는 코딩 모험〉 (고암작은도서관)",
+   "title": "겨울방학 특강 〈뚜루봇과 떠나는 코딩 여행〉 (고암작은도서관)",
    "startDate": "2026-12-22",
    "endDate": "2027-01-10",
    "time": "수업 2027년 1월 12일~26일 매주 화요일 오후 2시~3시 30분 (3회)",
@@ -212,40 +170,12 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7705"
   },
   {
-   "id": "양주-16",
-   "category": "체험·교육",
-   "region": "양주",
-   "title": "[겨울독서교실] 눈 오는 날, 속닥속닥 (꿈나무도서관)",
-   "startDate": "2026-12-28",
-   "endDate": "2027-01-02",
-   "time": "수업 2027년 1월 9일~30일 매주 토요일 오전 10시~12시 (4회)",
-   "place": "꿈나무도서관 유아자료실 배움방",
-   "address": "",
-   "fee": "재료비 10,000원",
-   "description": "꿈나무도서관의 겨울독서교실로 그림책과 활동을 함께 하는 수업이에요. 6세~초등 3학년 12명을 받아요. 위 날짜는 신청 기간이고 재료비 입금 계좌는 신청자에게 문자로 알려 줘요. 재료 주문 뒤에는 재료비 환불이 안 돼요. 부모님 계정으로 대신 신청할 때는 아이 이름과 나이를 꼭 적어 주세요. 신청이 절반 미만이면 폐강될 수 있어요. 문의 031-8082-7405.",
-   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7720"
-  },
-  {
-   "id": "양주-17",
-   "category": "체험·교육",
-   "region": "양주",
-   "title": "[겨울독서교실] 빛과 그림자로 떠나는 겨울 이야기 여행 (장흥작은도서관)",
-   "startDate": "2026-12-28",
-   "endDate": "2027-01-24",
-   "time": "수업 2027년 1월 25일(월)~28일(목) 오전 10시~11시 30분 (4회)",
-   "place": "장흥작은도서관 2층 문화강좌실",
-   "address": "",
-   "fee": "무료",
-   "description": "겨울 그림책을 읽고 그림자 인형을 만들어 우리만의 그림자극을 완성하는 수업이에요. 대상은 초등 전 학년(2026년 기준) 10명이고 재료비는 없어요. 부모님 아이디로 접수할 땐 아이 이름·학교·학년을 적고, 형제가 같이 들으면 동반 인원을 설정해 주세요. 위 날짜는 신청 기간이에요.",
-   "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7685"
-  },
-  {
-   "id": "양주-18",
+   "id": "양주-13",
    "category": "체험·교육",
    "region": "양주",
    "title": "[겨울독서교실] 빛을 그리는 시간: 겨울빛 썬캐처 (장흥작은도서관)",
    "startDate": "2026-12-28",
-   "endDate": "2027-01-25",
+   "endDate": "2027-01-21",
    "time": "수업 2027년 1월 28일(목) 오후 1시 30분~3시 30분",
    "place": "장흥작은도서관 2층 문화강좌실",
    "address": "",
@@ -254,7 +184,7 @@
    "url": "https://www.libyj.go.kr/ojlake/menu/10082/program/30021/lectureDetail.do?lectureIdx=7684"
   },
   {
-   "id": "의정부-19",
+   "id": "의정부-14",
    "category": "공연·전시",
    "region": "의정부",
    "title": "지역작가 공감갤러리 〈한 작가 한 달〉",
@@ -268,7 +198,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_04D.php?EXB_CODE=202605061540479"
   },
   {
-   "id": "의정부-20",
+   "id": "의정부-15",
    "category": "공연·전시",
    "region": "의정부",
    "title": "지역작가 활성화 지원사업 선정작가전",
@@ -282,7 +212,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_04D.php?EXB_CODE=202612260930020"
   },
   {
-   "id": "의정부-21",
+   "id": "의정부-16",
    "category": "공연·전시",
    "region": "의정부",
    "title": "2027 신년음악회 〈유쾌한 의정부〉 (유쾌한오케스트라)",
@@ -296,7 +226,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202612221723228"
   },
   {
-   "id": "의정부-22",
+   "id": "의정부-17",
    "category": "공연·전시",
    "region": "의정부",
    "title": "뮤지컬 헬로카봇 〈카봇크루가 되어줘!〉",
@@ -310,7 +240,21 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202612111248129"
   },
   {
-   "id": "의정부-23",
+   "id": "의정부-18",
+   "category": "공연·전시",
+   "region": "의정부",
+   "title": "BOOK CONCERT 2007 20주년 기념 〈산책〉",
+   "startDate": "2027-02-17",
+   "endDate": "2027-06-16",
+   "time": "2027년 2월 17일·4월 21일·6월 16일(수) 오후 2시, 110분",
+   "place": "의정부예술의전당 소극장",
+   "address": "경기도 의정부시 의정로 1 (의정부예술의전당)",
+   "fee": "일반 30,000원 (수요일 문화가 있는 날 20,000원, 3회 시즌권 45,000원)",
+   "description": "20주년을 맞은 북콘서트 시리즈로, 2월·4월·6월 수요일 낮 2시에 한 번씩 열려요. 8세 이상(초등학생부터) 볼 수 있고 공연 시간은 110분이에요. 문화가 있는 날 할인으로 2만 원에 볼 수 있고 3회 시즌권은 50세트 한정이에요. 문의 070-8098-9571.",
+   "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202612291545133"
+  },
+  {
+   "id": "의정부-19",
    "category": "공연·전시",
    "region": "의정부",
    "title": "한글용사 아이야 라이브 〈달라도 친구야!〉",
@@ -324,7 +268,7 @@
    "url": "https://www.uac.or.kr/newuac/performance/performance_01D.php?PFM_CODE=202612151403500"
   },
   {
-   "id": "동두천-24",
+   "id": "동두천-20",
    "category": "체험·교육",
    "region": "동두천",
    "title": "경기북부어린이박물관 다시 문 열어요",
@@ -338,7 +282,21 @@
    "url": "https://ngcm.ggcf.kr/boards/news/articles/633"
   },
   {
-   "id": "연천-25",
+   "id": "동두천-21",
+   "category": "공연·전시",
+   "region": "동두천",
+   "title": "꿈나무정보도서관 1월 주말영화 (주먹왕 랄프 2·이웃집 토토로 등)",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-30",
+   "time": "매주 토요일 오후 2시 ~ 4시 (1/2 주먹왕 랄프 2, 1/9 카 2, 1/16 가디언의 전설, 1/23 이웃집 토토로, 1/30 눈의 여왕 3)",
+   "place": "꿈나무정보도서관 3층 시네마천국",
+   "address": "경기도 동두천시 지행로 38 (꿈나무정보도서관)",
+   "fee": "무료",
+   "description": "꿈나무정보도서관에서 1월 매주 토요일에 가족 영화를 무료로 틀어 줘요. 주먹왕 랄프 2, 카 2, 가디언의 전설, 이웃집 토토로, 눈의 여왕 3 순서로 상영해요. 따로 신청 없이 현장에서 바로 볼 수 있고, 바깥 음료·음식은 못 먹어요. 문의 031-860-3281.",
+   "url": "https://www.ddc.go.kr/ddc/selectBbsNttView.do?key=105&bbsNo=25&nttNo=163781"
+  },
+  {
+   "id": "연천-22",
    "category": "축제·장터",
    "region": "연천",
    "title": "2026 연말연시 빛의 광장",
@@ -352,7 +310,7 @@
    "url": "https://www.facebook.com/talkyc/posts/1437980045146827"
   },
   {
-   "id": "연천-26",
+   "id": "연천-23",
    "category": "체험·교육",
    "region": "연천",
    "title": "2027년 추천도서 가가호호 책배달 서비스 (어린이)",
@@ -366,7 +324,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1302"
   },
   {
-   "id": "연천-27",
+   "id": "연천-24",
    "category": "공연·전시",
    "region": "연천",
    "title": "교류전 《오스트로네시아의 의복》 (전곡선사박물관)",
@@ -380,7 +338,7 @@
    "url": "https://jgpm.ggcf.kr/exhibitions/115"
   },
   {
-   "id": "연천-28",
+   "id": "연천-25",
    "category": "체험·교육",
    "region": "연천",
    "title": "[겨울독서교실] 그림책으로 보는 감정 이야기 (연천 중앙도서관)",
@@ -394,7 +352,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1307"
   },
   {
-   "id": "연천-29",
+   "id": "연천-26",
    "category": "체험·교육",
    "region": "연천",
    "title": "[겨울독서교실] 동화로 보는 역사 이야기 (연천 중앙도서관)",
@@ -408,7 +366,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1308"
   },
   {
-   "id": "연천-30",
+   "id": "연천-27",
    "category": "체험·교육",
    "region": "연천",
    "title": "[겨울독서교실] 생각이 쑥쑥! 지혜가 솔솔! 창의 한자 놀이 (연천도서관)",
@@ -422,21 +380,7 @@
    "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1312"
   },
   {
-   "id": "연천-31",
-   "category": "체험·교육",
-   "region": "연천",
-   "title": "[겨울독서교실] 이야기와 보드게임 (연천 중앙도서관)",
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-30",
-   "time": "수업 2027년 1월 9일~30일 매주 토요일 오전 10시 30분~12시 30분",
-   "place": "연천군 중앙도서관 다목적실",
-   "address": "",
-   "fee": "",
-   "description": "책 이야기를 듣고 보드게임도 함께 해 보는 초등학생 겨울독서교실이에요. 초등학생 12명을 선착순으로 받아요. 위 날짜는 신청 기간이고 12월 21일 오전 9시부터 연천군도서관 홈페이지 문화마당 > 수강신청에서 받아요. 문의 031-839-4413.",
-   "url": "https://library.yeoncheon.go.kr/menu/10051/program/30013/lectureDetail.do?lectureIdx=1309"
-  },
-  {
-   "id": "포천-32",
+   "id": "포천-28",
    "category": "축제·장터",
    "region": "포천",
    "title": "포천백운계곡 동장군축제",
@@ -448,6 +392,48 @@
    "fee": "",
    "description": "백운계곡에서 열리는 겨울 축제로 눈썰매, 얼음썰매, 어린이 놀이시설, 얼음낚시와 실내 낚시를 즐길 수 있어요. 대부분 프로그램이 땅 위에서 진행돼 어린아이도 함께 놀기 좋대요. 대형 얼음 트리 포토존과 20여 가지 먹거리도 있어요. 문의 031-536-9917.",
    "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=12109&pRo=2"
+  },
+  {
+   "id": "포천-29",
+   "category": "체험·교육",
+   "region": "포천",
+   "title": "[겨울방학] 나만의 패브릭 다이어리 꾸미기 (면암중앙도서관)",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-14",
+   "time": "수업 2027년 1월 20일(수) 오전 11시~12시 30분",
+   "place": "면암중앙도서관 독서토론실1",
+   "address": "경기도 포천시 신북면 중앙로207번길 26 (면암중앙도서관)",
+   "fee": "재료비 5,000원",
+   "description": "천으로 된 다이어리를 내 마음대로 꾸며 보는 만들기 수업이에요. 대상은 초등 3학년~중학생 10명이고, 재료비 5천 원은 입금 후 환불이 안 돼요. 위 날짜는 신청 기간이고 12월 31일(목) 오전 10시부터 면암중앙도서관 홈페이지에서 선착순으로 받아요. 접수 시작 후 5일은 포천시민 우선이고, 연락 없이 안 오면 다음 프로그램 참여가 2번 제한돼요. 문의 031-538-3912.",
+   "url": "https://lib.pocheon.go.kr/center/menu/10134/program/30014/lectureDetail.do?lectureIdx=7183"
+  },
+  {
+   "id": "포천-30",
+   "category": "체험·교육",
+   "region": "포천",
+   "title": "[겨울방학] 제주를 품은 보드게임, 세계유산을 만나다 (면암중앙도서관)",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-12",
+   "time": "수업 2027년 1월 16일(토) 오전 10시~12시",
+   "place": "면암중앙도서관 독서토론실1",
+   "address": "경기도 포천시 신북면 중앙로207번길 26 (면암중앙도서관)",
+   "fee": "",
+   "description": "보드게임으로 제주의 세계유산을 알아보는 수업이고, 참가한 아이에게 보드게임 「구십구(99)」를 줘요. 대상은 초등 3~6학년 15명이에요. 위 날짜는 신청 기간이고 12월 31일(목) 오전 10시부터 면암중앙도서관 홈페이지에서 선착순으로 받아요. 접수 시작 후 5일은 포천시민 우선이고, 연락 없이 안 오면 다음 프로그램 참여가 2번 제한돼요. 문의 031-538-3912.",
+   "url": "https://lib.pocheon.go.kr/center/menu/10134/program/30014/lectureDetail.do?lectureIdx=7182"
+  },
+  {
+   "id": "포천-31",
+   "category": "체험·교육",
+   "region": "포천",
+   "title": "[겨울방학] 책읽는 꼬마 음악가: 그림책 뮤직테라피 (면암중앙도서관)",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-19",
+   "time": "수업 2027년 1월 26일(화)·29일(금) 오전 10시~12시 (2회)",
+   "place": "면암중앙도서관 독서토론실1",
+   "address": "경기도 포천시 신북면 중앙로207번길 26 (면암중앙도서관)",
+   "fee": "",
+   "description": "그림책을 읽고 음악으로 마음을 표현해 보는 뮤직테라피 수업이에요. 대상은 초등 전학년 15명이에요. 위 날짜는 신청 기간이고 12월 31일(목) 오전 10시부터 면암중앙도서관 홈페이지에서 선착순으로 받아요. 접수 시작 후 5일은 포천시민 우선이고, 연락 없이 안 오면 다음 프로그램 참여가 2번 제한돼요. 문의 031-538-3912.",
+   "url": "https://lib.pocheon.go.kr/center/menu/10134/program/30014/lectureDetail.do?lectureIdx=7184"
   }
  ]
 }
